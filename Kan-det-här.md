@@ -2,9 +2,9 @@
 
 **Skapa funktioner som tar (minst) 2 argument**
 
-`def add(tal1: , tal2:)`
+    def add(tal1: , tal2:)
 
-`end`
+    end
 
 
 
