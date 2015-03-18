@@ -2,10 +2,11 @@
 
 **Skapa funktioner som tar (minst) 2 argument**
 
+    ```ruby
     def add(tal1: , tal2:)
 
     end
-
+    ```
 
 
 **Anropa en funtion med minst 2 argument**
